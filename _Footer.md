@@ -1,1 +1,1 @@
-&copy; [Vrutik Prajapati](https://github.com/vrutik2809) | 2023
+&copy; 2023 [Vrutik Prajapati](https://github.com/vrutik2809)
